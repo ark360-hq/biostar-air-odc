@@ -1,0 +1,140 @@
+{
+  "files": [
+    {
+      "path": "android/libs/SpaceSDK.aar",
+      "sha256": "de24c7692c82e7f788da811c076d6820e2907dd77aa3b425b0824bd53116b041"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/Info.plist",
+      "sha256": "9c244fb912db98f84497c2a616f134bac1a547c5ea27fb3d2bdc551b7110d118"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/AccessLevelDataModel.momd/AccessLevelDataModel.mom",
+      "sha256": "e60f9cfc78c914fb1ca341254c70f11a5facfd95c5658ad41c589855d0aa29db"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/AccessLevelDataModel.momd/VersionInfo.plist",
+      "sha256": "821460df244de9314388e723026497c438abc76203a29f924ff98736e21a25cd"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/AirfobSpaceSDK",
+      "sha256": "67990131379acae0b805afe1b4b80a5f590ff344bc292a033faa931805099b77"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Headers/AirfobSpaceSDK-Swift.h",
+      "sha256": "8d42b5f76fd9890e257e9e804c4b27d52ee5669c560b21ce0987595e1358eeb5"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Headers/AirfobSpaceSDK.h",
+      "sha256": "6cc54fc1cd467a5d04b5e49d287ac99460428abeb33a6eacbd39d827e880180f"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Info.plist",
+      "sha256": "62b9cece27816c64b25fd7bcf7d8cd3cbf13150360ffe495afe6783f4eddf737"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/LICENSE",
+      "sha256": "675181c03fc1302a1c8554c00f7be9bb420c5dbc9dcc2013433cec144413de03"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios.abi.json",
+      "sha256": "a4aab19bad629bd1f20fca71cd225b086eb36a90385333dcaefd009dae51e588"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios.private.swiftinterface",
+      "sha256": "f27bc2f9615a6cc8ed7bb459a2fcd1f8580050096a9411978952daf78c0f9857"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios.swiftdoc",
+      "sha256": "0c8937c880166f6d9014a55d5e011eb17aba3feffbc2b5a04ef796082c3669b0"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios.swiftinterface",
+      "sha256": "f27bc2f9615a6cc8ed7bb459a2fcd1f8580050096a9411978952daf78c0f9857"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/Modules/module.modulemap",
+      "sha256": "7b2de97392cf96d8a2e46a415eb46392496fb28132908100d7250e2b05920dea"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/_CodeSignature/CodeResources",
+      "sha256": "22e22cff1c5dc07de9c2e1189e2e710a4ab63d72680915e02fa66b8bdbf061f7"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64/AirfobSpaceSDK.framework/amazonRoot.der",
+      "sha256": "8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/AccessLevelDataModel.momd/AccessLevelDataModel.mom",
+      "sha256": "e60f9cfc78c914fb1ca341254c70f11a5facfd95c5658ad41c589855d0aa29db"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/AccessLevelDataModel.momd/VersionInfo.plist",
+      "sha256": "821460df244de9314388e723026497c438abc76203a29f924ff98736e21a25cd"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/AirfobSpaceSDK",
+      "sha256": "9cd62e2cc5866812dff25fa4963492c3a46ac2c446fa87114ae030d9af9c3b4d"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Headers/AirfobSpaceSDK-Swift.h",
+      "sha256": "433f3792be87d5fb668976c6fe4e032d3361764c502dd11c52b794ab8d3d7f21"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Headers/AirfobSpaceSDK.h",
+      "sha256": "6cc54fc1cd467a5d04b5e49d287ac99460428abeb33a6eacbd39d827e880180f"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Info.plist",
+      "sha256": "78315908974f93abdc526d5a536376575b3eeaf46c5c7a8d17aeac4f65f1d186"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/LICENSE",
+      "sha256": "675181c03fc1302a1c8554c00f7be9bb420c5dbc9dcc2013433cec144413de03"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios-simulator.abi.json",
+      "sha256": "f2bc900c1997613abb070704ea5d10a3dc2e42f1133ec331f7874a3af162e534"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface",
+      "sha256": "fc0e52ac7526bd73e5910d13a15e65847ac0cc67522dc0d4b67b8efef8697582"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc",
+      "sha256": "e81beac01dd97b6f32a2753bb3ab74298c2b0045491a03b0495df01ba5de6be3"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface",
+      "sha256": "fc0e52ac7526bd73e5910d13a15e65847ac0cc67522dc0d4b67b8efef8697582"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json",
+      "sha256": "f2bc900c1997613abb070704ea5d10a3dc2e42f1133ec331f7874a3af162e534"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface",
+      "sha256": "53af7146a5bdbcf901dd8a6fb165e286bff4a799f35c05df483ebebb5906578b"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc",
+      "sha256": "5ea596137135be830d7cc09121a199fb7bb974d32958758a71c9cf98b274d1df"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/AirfobSpaceSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface",
+      "sha256": "53af7146a5bdbcf901dd8a6fb165e286bff4a799f35c05df483ebebb5906578b"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/Modules/module.modulemap",
+      "sha256": "7b2de97392cf96d8a2e46a415eb46392496fb28132908100d7250e2b05920dea"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/_CodeSignature/CodeResources",
+      "sha256": "68902cdcd235e85ae64c3b9b884430579211e5bb3df1f8983865b8f9e28284d8"
+    },
+    {
+      "path": "ios/Frameworks/AirfobSpaceSDK.xcframework/ios-arm64_x86_64-simulator/AirfobSpaceSDK.framework/amazonRoot.der",
+      "sha256": "8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e"
+    }
+  ]
+}

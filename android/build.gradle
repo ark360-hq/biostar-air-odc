@@ -1,0 +1,116 @@
+// Capacitor plugin module for Suprema Airfob Space SDK for Android 1.0.24.
+// Every version below can be overridden from the app's variables.gradle (rootProject.ext).
+
+ext {
+    junitVersion = project.hasProperty('junitVersion') ? rootProject.ext.junitVersion : '4.13.2'
+    androidxAppCompatVersion = project.hasProperty('androidxAppCompatVersion') ? rootProject.ext.androidxAppCompatVersion : '1.7.0'
+}
+
+// The fallback is untyped: SDK levels are numbers, library versions are strings.
+def v = { String name, fallback -> rootProject.ext.has(name) ? rootProject.ext.get(name) : fallback }
+
+buildscript {
+    ext.kotlin_version = project.hasProperty('kotlin_version') ? rootProject.ext.kotlin_version : '2.1.21'
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.7.2'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+android {
+    namespace = "au.com.ark360.biostarair"
+    compileSdk = v('compileSdkVersion', 35)
+    defaultConfig {
+        // The SDK's own manifest says 24.
+        minSdkVersion Math.max(24, v('minSdkVersion', 24) as int)
+        targetSdkVersion v('targetSdkVersion', 35)
+        versionCode 1
+        versionName "0.1.0"
+        consumerProguardFiles 'proguard-rules.pro'
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    lintOptions {
+        abortOnError false
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+    kotlinOptions {
+        jvmTarget = '21'
+    }
+}
+
+repositories {
+    google()
+    mavenCentral()
+}
+
+// Public wrapper copies hold no AAR. When the file is missing, fetch it with
+// the token the ODC build action wrote to variables.gradle (SPEC-0003-R09).
+def aarFile = file('libs/SpaceSDK.aar')
+if (!aarFile.exists()) {
+    def token = null
+    if (rootProject.ext.has('biostarSdkToken')) {
+        token = rootProject.ext.get('biostarSdkToken')
+    }
+    if (token == null || token.toString().trim().isEmpty()) {
+        token = System.getenv('BIOSTAR_SDK_TOKEN')
+    }
+    if (token == null || token.toString().trim().isEmpty()) {
+        throw new GradleException('BioStar Air SDK is missing. Set secret BioStarSdkToken so the build can fetch it.')
+    }
+    exec {
+        workingDir projectDir.parentFile
+        environment 'BIOSTAR_SDK_TOKEN', token.toString()
+        commandLine 'node', 'scripts/fetch-sdk.mjs'
+    }
+    if (!aarFile.exists()) {
+        throw new GradleException('BioStar Air SDK fetch did not place SpaceSDK.aar')
+    }
+}
+
+dependencies {
+    implementation project(':capacitor-android')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
+
+    // Suprema SDK, vendored by scripts/vendor-sdk.mjs (not in source control: supplied privately to ARK360).
+    // Only SpaceSDK.aar is vendored; its support libraries come from Maven at the versions BTR OS ships.
+    implementation files('libs/SpaceSDK.aar')
+
+    // Support libraries the SDK is built against (btros src/BTROS.Mobile/vendored-files.json).
+    implementation "com.squareup.retrofit2:retrofit:${v('bsaRetrofitVersion', '3.0.0')}"
+    implementation "com.squareup.retrofit2:adapter-rxjava3:${v('bsaRetrofitVersion', '3.0.0')}"
+    implementation "com.squareup.retrofit2:converter-gson:${v('bsaRetrofitVersion', '3.0.0')}"
+    implementation "com.squareup.okhttp3:okhttp:${v('bsaOkHttpVersion', '4.12.0')}"
+    implementation "com.squareup.okio:okio-jvm:${v('bsaOkioVersion', '3.6.0')}"
+    implementation "io.reactivex.rxjava3:rxjava:${v('bsaRxJavaVersion', '3.1.10')}"
+    implementation "io.reactivex.rxjava3:rxandroid:${v('bsaRxAndroidVersion', '3.0.2')}"
+    implementation "org.reactivestreams:reactive-streams:1.0.4"
+    implementation "com.auth0.android:jwtdecode:${v('bsaJwtDecodeVersion', '2.0.2')}"
+    implementation "net.zetetic:sqlcipher-android:${v('bsaSqlCipherVersion', '4.10.0')}@aar"
+    implementation "androidx.sqlite:sqlite:${v('bsaSqliteVersion', '2.5.2')}"
+    implementation "org.slf4j:slf4j-api:${v('bsaSlf4jVersion', '2.0.17')}"
+    implementation "com.google.code.gson:gson:${v('bsaGsonVersion', '2.13.2')}"
+    // SDK 1.0.24 is built against Room 2.8 (btros ADR-0082). An older Room crashes at runtime.
+    implementation "androidx.room:room-runtime:${v('bsaRoomVersion', '2.8.4')}"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:${v('bsaCoroutinesVersion', '1.10.2')}"
+    implementation "androidx.lifecycle:lifecycle-process:${v('bsaLifecycleVersion', '2.9.4')}"
+    // The SDK's manifest declares a FirebaseMessagingService subclass, so Firebase Messaging must be on
+    // the classpath even when the app sends no push. Without google-services.json Firebase stays idle.
+    implementation "com.google.firebase:firebase-messaging:${v('bsaFirebaseMessagingVersion', '24.1.2')}"
+
+    testImplementation "junit:junit:$junitVersion"
+}

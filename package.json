@@ -1,0 +1,44 @@
+{
+  "name": "@ark360/capacitor-biostar-air",
+  "version": "0.1.0",
+  "description": "Capacitor plugin for the Suprema BioStar Air (Airfob Space) mobile access SDK, for OutSystems ODC (MABS 12+) and other Capacitor apps.",
+  "main": "dist/plugin.cjs.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "unpkg": "dist/plugin.js",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "android/proguard-rules.pro",
+    "android/libs/",
+    "dist/",
+    "ios/Sources/",
+    "ios/Frameworks/",
+    "Package.swift",
+    "Ark360CapacitorBiostarAir.podspec"
+  ],
+  "author": "ARK360",
+  "license": "UNLICENSED",
+  "private": true,
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "native",
+    "biostar",
+    "suprema",
+    "airfob",
+    "outsystems",
+    "odc"
+  ],
+  "peerDependencies": {
+    "@capacitor/core": ">=7.0.0"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  }
+}

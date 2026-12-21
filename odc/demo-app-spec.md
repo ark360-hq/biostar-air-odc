@@ -10,7 +10,7 @@
 | Name | `BioStarAirDemo` |
 | App identifier (Android package / iOS bundle id) | `au.com.ark360.biostardemo` |
 | Dependencies | The `BioStarAir` library: every client action, the `NearbyReader` structure and the `BioStarAirEvents` block |
-| Version text passed to `Initialise` | `0.1.0` |
+| Version text passed to `Initialise` | `0.1.2` |
 | Screens | `Home` only (anonymous access) |
 | Distribution | MABS 12 or later, Capacitor, Android and iOS |
 
@@ -63,7 +63,7 @@ Never put `ApiKey` or `ActivateToken` in `Detail`. Failures log `ErrorCode` and 
 | Action | Steps |
 |---|---|
 | `OnReady` (screen) | `CheckPlugin` → `IsAvailable`. Log `plugin available` or `plugin missing` |
-| `Initialise` | Require host, key and site id (feedback message if blank). `Initialise(ApiHost, ApiKey, "BioStar Air demo", "0.1.0", "Door access active", True)`. Then `GetKeyStatus` → `KeyText` = `On this phone` when `HasKey`, else `Not added` |
+| `Initialise` | Require host, key and site id (feedback message if blank). `Initialise(ApiHost, ApiKey, "BioStar Air demo", "0.1.2", "Door access active", True)`. Then `GetKeyStatus` → `KeyText` = `On this phone` when `HasKey`, else `Not added` |
 | `Permissions` | Loop at most 4 times: `CheckScanAccess`; if `Blocker` = `none` stop; else log the blocker, `RequestScanAccess(Blocker)`. Finish with one more `CheckScanAccess` and log its blocker. Do not ask for `backgroundLocation` (the demo does not use hands-free) |
 | `ActivateKey` | `GetKeyStatus`; if `HasKey`, log `already on this phone` and stop. Else require a token, `ActivateKey(ActivateToken)`. On success set `KeyText` = `On this phone` and clear `ActivateToken`. On `TOKEN_CONSUMED` show "That token was already used. Get a new one." |
 | `StartScan` | `StartScan(Background False, HandsFree False, Sensitivity 3)` |

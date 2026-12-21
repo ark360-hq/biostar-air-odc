@@ -8,7 +8,7 @@ The working repository stays private. MABS installs a public wrapper copy that h
 | --- | --- | --- |
 | Used | On the MABS build machine | As `PluginSource` |
 | Purpose | Downloads the private AAR and XCFramework | Installs the wrapper |
-| Comes from | A GitHub token that can read this private repository | `https://github.com/ark360-hq/biostar-air-odc#v0.1.1` |
+| Comes from | A GitHub token that can read this private repository | `https://github.com/ark360-hq/biostar-air-odc#v0.1.2` |
 | Stored in | Secret setting `BioStarSdkToken` | Setting `PluginSource` |
 
 Neither token goes in git.
@@ -19,7 +19,7 @@ Copy the licensed files in with `scripts/vendor-sdk.mjs`. See the README.
 
 ## In an ODC build
 
-1. Set `PluginSource` to `https://github.com/ark360-hq/biostar-air-odc#v0.1.1`.
+1. Set `PluginSource` to `https://github.com/ark360-hq/biostar-air-odc#v0.1.2`.
 2. Set secret `BioStarSdkToken` in ODC Portal.
 3. The extensibility configuration passes secret `BioStarSdkToken` to the build action as `BIOSTAR_SDK_TOKEN`. Android Gradle writes `biostarSdkToken` and `android/build.gradle` runs `scripts/fetch-sdk.mjs` when the AAR is missing. The iOS build phase runs the same script. The script checks `scripts/sdk-files.json`.
 4. Treat the ODC source download as a secret. After a successful build it holds the unpacked SDK and the fetch token.

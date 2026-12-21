@@ -73,7 +73,7 @@ Where these come from is your app's business. In most designs:
 The working repository stays private. MABS installs a public wrapper copy that holds no SDK (ADR-0004).
 
 1. Keep the licensed binaries on private `release/v0.1.1` (`e3960223738a4a95f1c98ed4e4cebca579e94a87`). That tree holds the unmodified SDK, `NOTICE.md` and the SHA-256 list.
-2. Pin `PluginSource` to `https://github.com/ark360-hq/biostar-air-odc#v0.1.1`. Refreshing that public copy needs a separate owner yes.
+2. Pin `PluginSource` to `https://github.com/ark360-hq/biostar-air-odc#v0.1.2`. Refreshing that public copy needs a separate owner yes.
 3. Create a GitHub **fine-grained personal access token** with read-only Contents access to the private working repository, and an expiry date. Store it in secret setting `BioStarSdkToken`. The extensibility configuration passes that secret to the build action as `BIOSTAR_SDK_TOKEN`.
 4. The extensibility configuration reads `PluginSource`: `"npm": "$extensibilitySettings.PluginSource"`.
 5. On Android, `android/build.gradle` runs `scripts/fetch-sdk.mjs` when `SpaceSDK.aar` is missing. On iOS, the build action adds a build phase that runs the same script. Whether that iOS phase runs before Swift Package Manager needs the XCFramework is still to verify on the first MABS iOS build.
@@ -108,7 +108,7 @@ When the SDK is updated, refresh the private release, then change only the publi
 
 | Setting | Suggested default |
 |---|---|
-| `PluginSource` | none: set in ODC Portal to `https://github.com/ark360-hq/biostar-air-odc#v0.1.1` |
+| `PluginSource` | none: set in ODC Portal to `https://github.com/ark360-hq/biostar-air-odc#v0.1.2` |
 | `BioStarSdkToken` (Secret) | none: set in ODC Portal. Read-only token for the private SDK store |
 | `BluetoothUsageDescription` | `Uses Bluetooth to find nearby doors and open them with your phone key.` |
 | `LocationUsageDescription` | `Uses your location to find nearby doors for phone key access.` |

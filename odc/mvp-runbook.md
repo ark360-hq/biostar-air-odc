@@ -7,13 +7,13 @@
 - Capacitor plugin on `main`.
 - Private `release/v0.1.1` at `e3960223738a4a95f1c98ed4e4cebca579e94a87` holds the unmodified SDK binaries.
 - ODC library sources, connector reference, developer guide and this runbook.
-- Public wrapper `https://github.com/ark360-hq/biostar-air-odc#v0.1.1`. A clone of that tag holds no SDK binary.
+- Public wrapper `https://github.com/ark360-hq/biostar-air-odc#v0.1.2`. A clone of that tag holds no SDK binary.
 
 ## Steps for the owner
 
 ### 1. Specs and custody
 
-The specs for this lane are SPEC-0001 to SPEC-0005. ADR-0004 records the public wrapper split. The public copy is `https://github.com/ark360-hq/biostar-air-odc#v0.1.1`. A later refresh of that copy needs its own yes.
+The specs for this lane are SPEC-0001 to SPEC-0005. ADR-0004 records the public wrapper split. The public copy is `https://github.com/ark360-hq/biostar-air-odc#v0.1.2`. A later refresh of that copy needs its own yes.
 
 ### 2. Reader
 
@@ -21,7 +21,7 @@ Record the reader, or record that none is available (SPEC-0001-R04). Test when n
 
 ### 3. ODC Studio: the library
 
-Follow [developer-guide.md](developer-guide.md) section 4. Land every client action in `client-actions/` and the events block. Settings: `PluginSource` (`https://github.com/ark360-hq/biostar-air-odc#v0.1.1`), secret `BioStarSdkToken`, and the four usage-description texts.
+Follow [developer-guide.md](developer-guide.md) section 4. Land every client action in `client-actions/` and the events block. Settings: `PluginSource` (`https://github.com/ark360-hq/biostar-air-odc#v0.1.2`), secret `BioStarSdkToken`, and the four usage-description texts.
 
 ### 4. ODC Studio: the connector and the demo
 
